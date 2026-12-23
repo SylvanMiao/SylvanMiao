@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 - 🛠️ I'm messing with image denoise & reconstruction
-- 📚 Also trying to learn vision-LLM, AI infra, and Japanese on the side
+- 📚 Also trying to learn vision-LLM, AI infra
 
 ## 📊 Last 7days I Spent My Time On
 
